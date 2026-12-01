@@ -1,7 +1,5 @@
 # Experience-Based Testing  
 
-Main focal points: 
-
 Error Guessing:
 predicting what might break
 
