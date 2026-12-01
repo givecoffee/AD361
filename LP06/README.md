@@ -63,8 +63,8 @@ Leave 2 terminals opened and here are the rentals resources for the browser: htt
 Trying to book without touching the dropdown (observed it showed Cozy Cabin) but did not touch it, put a date of 01/01/2027, left number of guests at 1. After clicking Confirm Booking, checked Bookings and it does not show a location. 
 
 Included is a small recording-to-gif:
+![booking for no rental](screenshots/bookingNoRental.gif)
 
-(bookingNoRental.gif)
 
 Interesting note: I noticed is that the rentals only load when you visit the Home Page first. 
 
