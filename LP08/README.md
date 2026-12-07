@@ -21,8 +21,8 @@ These don't always line up. Something can be low severity but high priority (lik
 
 ## Requirements I tested against
 
-- R1: A reservation may include 1–12 guests
-- R2: A reservation may last 1–31 nights
+- R1: A reservation may include 1-12 guests
+- R2: A reservation may last 1-31 nights
 - R3: Check-in must occur before checkout
 - R4: All requested nights must be available
 - R5: A valid reservation includes a one-time $50 cleaning fee
@@ -30,7 +30,7 @@ These don't always line up. Something can be low severity but high priority (lik
 
 ## Starting the app
 
-Same as LP06, the app needs 2 terminals in GitBash:
+Same as LP06, the app needs 2 terminals in GitBash (or whatever terminal you prefer):
 
 ```
 cd ~/LP08/airbnb-clone-ts
@@ -86,9 +86,13 @@ Form with 13 guests entered:
 
 ![13 guests on the form](screenshots/guests13Form.png)
 
+![Add booking with 13 guests](screenshots/AddBooking13Guests.gif)
+
 Bookings page after submitting 13 and 100:
 
 ![bookings over the guest limit](screenshots/bookingsOverLimit.png)
+
+![bookings over 100](screenshots/BookingsAt100.gif)
 
 Possible cause: in AddBooking.tsx the guests input only has min="1" and no max="12", and handleSubmit sends the form data straight to addBooking without checking anything. So the only validation is whatever the browser does with the HTML attributes.
 
