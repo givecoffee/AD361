@@ -1,6 +1,6 @@
 # Lab 04: Test Planning and Defect Management
 
-This is the same Counter app from Lab03, so I already know what it's supposed to do: Increment adds 1, Decrement subtracts 1, and Reset sets the count back to 0. This time the goal is less about exploring and more about doing it the "planned" way. Write the plan first, design the test cases, run them, and if something fails, write it up so someone else could find it too.
+This is the same Counter app from Lab03, so I already know what it's supposed to do: Increment adds 1, Decrement subtracts 1, and Reset sets the count back to 0. This time the goal is less about exploring and more about doing it the "planned" way. Write the plan first, design the test cases, run them, and if something fails, write it up so someone else could find it too. Included the firefox screenshots as well as Chrome. 
 
 ## Starting the app
 
@@ -81,6 +81,12 @@ Jest results from npm test, 3 passed and 2 failed (TC03 and TC05):
 ![Test results](screenshots/TestResults.png)
 
 The weird thing is that coverage is still 100% across the board.
+
+Tests Ran:
+
+![tests ran #1](screenshots/TestsRan1.png)
+
+![tests ran #2](screenshots/TestsRan2.png)
 
 ```
 npm test -- --coverage
