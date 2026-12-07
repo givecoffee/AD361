@@ -71,7 +71,7 @@ I picked finding 1 since it maps straight to one requirement and it's really eas
 | Date Reported | 12/06/2026 |
 | Reporter | Rae |
 | Application or Feature | North Vacation Booking, Add Booking form (/bookings/add) |
-| Test Environment | Local build, Vite dev server at localhost:5173, json-server at localhost:3001 with the provided db.json, Chrome on desktop |
+| Test Environment | Local build, Vite dev server at localhost:5173, json-server at localhost:3001 with the provided db.json, Chrome and Firefox on desktop |
 | Preconditions | json-server is running on port 3001 and the app is running. User starts on the Home page so the rentals list loads. |
 | Steps to Reproduce | 1. Open http://localhost:5173/ and wait for the rentals to show. 2. Click Add Booking in the nav bar. 3. Pick Cozy Cabin from the Rental dropdown. 4. Set Date to 12/20/2026. 5. Type 13 in Number of Guests. 6. Click Confirm Booking. 7. Click Bookings in the nav bar. |
 | Expected Result | The booking is not saved and an error says the number of guests must be between 1 and 12. |
