@@ -137,4 +137,4 @@ Confirmation testing once it's fixed: rerun TC03 and TC05 by hand and with npm t
 
 ## Reflection
 
-Planning first made this go a lot faster than Lab03. Since I already wrote down what each button should do and what "done" looked like, I knew right away the Decrement result was a failure and not something I had to stop and think about. Having the test cases also written as Jest tests means confirmation testing is just running npm test again instead of clicking everything by hand.
+Since I already wrote down what each button should do and what "done" looked like, I knew right away the Decrement result was a failure and not something I had to stop and think about. Having the test cases also written as Jest tests means confirmation testing is just running npm test again instead of clicking everything by hand.
