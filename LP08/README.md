@@ -110,3 +110,7 @@ Defect 3 is the only one I marked Urgent. Defects 2 and 4 are just as severe, bu
 Looking at the code, most of these come from the same place. The form trusts whatever is typed in and saves it with no validation, and there's no check against other bookings. A shared validation function that checks the guests, dates, and rental before calling addBooking would cover findings 1, 2 (once checkout exists) and 4.
 
 For process, having the requirements turned into test cases before the form was built (like the equivalence partitions we did in LP03) would have caught the 13 guest boundary early. And adding json-server to the starter README would stop finding 6 from happening to the next tester.
+
+## AI Disclosure
+
+AI used for the drafting of this write-up as well as testing ideas.
